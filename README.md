@@ -4,8 +4,6 @@
 
 Teksto tema pasirinkta pagal lietuviškos Vikipedijos straipsnį: [Jungtinės Amerikos Valstijos](https://lt.wikipedia.org/wiki/Jungtin%C4%97s_Amerikos_Valstijos). Failas `straipsnis_jav.txt` yra **savarankiškai parašyta JAV apžvalga**, o ne pažodžiui perkopijuotas Vikipedijos turinys. Tekste tyčia paliktos įvairių formų URL nuorodos, kad būtų ką tikrinti.
 
-![Programos veikimo schema](iliustracijos/veikimo_schema.svg)
-
 ## Kas įgyvendinta?
 
 | Reikalavimas | Realizacija |
