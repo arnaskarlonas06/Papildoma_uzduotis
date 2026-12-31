@@ -1,0 +1,21 @@
+# Kompiliavimo ir Code::Blocks darbiniai failai
+build/
+build-*/
+bin/
+obj/
+*.o
+*.obj
+*.exe
+*.layout
+*.depend
+*.log
+
+# Programos sugeneruoti rezultatai
+zodziu_statistika.txt
+eiluciu_indeksas.txt
+url_adresai.txt
+
+# Laikini failai
+*.tmp
+*.bak
+.DS_Store
