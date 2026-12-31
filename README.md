@@ -26,8 +26,6 @@ JAV_papildoma_uzduotis/
 ├── JAVAnalize.cbp
 ├── README.md
 ├── .gitignore
-├── iliustracijos/
-│   └── veikimo_schema.svg
 └── pavyzdiniai_rezultatai/
     ├── zodziu_statistika.txt
     ├── eiluciu_indeksas.txt
